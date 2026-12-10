@@ -1,0 +1,4 @@
+interface:
+  display_name: "主动问到关键细节"
+  short_description: "在购物推荐、方案选择和个性化计划中主动确认会改变结论的细节"
+  default_prompt: "$ask-what-matters 帮我推荐一个 500 元以内的耳机小尾巴。"
