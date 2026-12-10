@@ -18,6 +18,8 @@ npx skills add Bertli486/ask-what-matters --skill ask-what-matters --agent codex
 
 只在当前项目使用时，在项目目录中运行同一条命令，去掉 `--global`。
 
+也可以从仓库页面选择 **Code → Download ZIP**，解压后将包含 `SKILL.md` 的文件夹命名为 `ask-what-matters`，放入用户主目录的 `.agents/skills/`。仅在当前项目使用时，放入项目目录的 `.agents/skills/`。
+
 ## 使用
 
 在 Codex 的消息里输入 `$ask-what-matters`，然后写下你的请求。
